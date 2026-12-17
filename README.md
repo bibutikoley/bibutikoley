@@ -40,8 +40,8 @@ Most of my time now goes to the edge of what AI makes possible: agent-driven sof
 | [ai-sdlc-claude](https://github.com/bibutikoley/ai-sdlc-claude) ⭐ 7 · [live ↗](https://bibutikoley.github.io/ai-sdlc-claude/) | Anthropic's AI-Native SDLC Playbook as a Claude Code plugin: 14 slash commands, hooks as guardrails and approval gates, subagents, policy skills and a scaffolder that drops the whole loop into any repo | **Shell** |
 | [voice-transcription](https://github.com/bibutikoley/voice-transcription) | Live microphone transcription in the terminal, with five swappable ASR backends and vocabulary biasing for clinical speech | **Python** |
 | [NetworkConfig](https://github.com/bibutikoley/NetworkConfig) | Kotlin Multiplatform library for observing network connectivity in real time across Android and iOS | **Kotlin** |
+| [trainradar](https://github.com/bibutikoley/trainradar) | Flight-radar-style live map of Indian Railways trains powered by official NTES/CRIS data | **TypeScript** · indian-railways, live-map, maplibre |
 | [mcps-marketplace](https://github.com/bibutikoley/mcps-marketplace) · [live ↗](https://bibutikoley.github.io/mcps-marketplace/) | MCP plugin marketplace for AI coding agents: mobile device automation (Android + iOS) and Apple Notes | **Python** |
-| [mai-voice-pipecat](https://github.com/bibutikoley/mai-voice-pipecat) | Voice AI monorepo: Dockerized Pipecat server (SmallWebRTC) with native Android + iOS clients. Apple Silicon MLX STT/TTS servers, swappable local (Moonshine/Kokoro/Qwen) and cloud (Sarvam/Deepgram/Cartesia) providers, OpenAI-compatible or Sarvam LLM. | **Python** · android, apple-silicon, docker |
 
 <!-- PROJECTS:END -->
 
